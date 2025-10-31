@@ -1,0 +1,16 @@
+{
+	"appName": "AbilityTracker",
+	"description": "Tracks abilities detected on canvas by scanning for golden border colors.",
+	"appUrl": "./index.html",
+	"configUrl": "./appconfig.json",
+	"iconUrl": "./icon.png",
+	"defaultWidth": 350,
+	"defaultHeight": 500,
+	"minWidth": 300,
+	"minHeight": 400,
+	"maxWidth": 1000,
+	"maxHeight": 1000,
+	"requestHandlers": [ ],
+	"activators": [	],
+	"permissions": "pixel,overlay,gamestate"
+}
